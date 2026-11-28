@@ -98,7 +98,7 @@ article {
     height: auto;
 }
 
-h1 {
+.hero h1 {
     position: absolute;
     top: 20px;
     width: 100%;
@@ -106,6 +106,87 @@ h1 {
     text-align: center;
     background-color: var(--heading-overlay);
     color: var(--white-color);
+}
+
+.contact-info {
+    text-align: center;
+    padding: 16px 0;
+}
+
+.contact-info h1,
+.contact-info p {
+    color: var(--accent1-color);
+    margin: 4px 0;
+    padding: 0;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.contact-grid iframe {
+    display: block;
+    width: 100%;
+    height: 350px;
+    border: 0;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.form-row input,
+.form-row textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid var(--secondary-color);
+    font-family: var(--body-font);
+}
+
+.message-purpose {
+    border: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.message-purpose label,
+.newsletter label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.contact-form button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: none;
+    background-color: var(--accent1-color);
+    color: var(--accent2-color);
+    font-family: var(--heading-font);
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.employees-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
 }
 
 .hero article {
@@ -143,12 +224,14 @@ h1 {
     gap: 12px;
 }
 
-.adventures-grid figure {
+.adventures-grid figure,
+.employees-grid figure {
     margin: 0;
     text-align: center;
 }
 
-.adventures-grid img {
+.adventures-grid img,
+.employees-grid img {
     display: block;
     width: 100%;
     height: auto;
@@ -156,7 +239,8 @@ h1 {
     object-fit: cover;
 }
 
-.adventures-grid figcaption {
+.adventures-grid figcaption,
+.employees-grid figcaption {
     margin-top: 8px;
     text-align: center;
 }
