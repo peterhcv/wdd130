@@ -245,6 +245,133 @@ article {
     text-align: center;
 }
 
+.home-hero {
+    position: relative;
+}
+
+.home-hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.home-hero h1 {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    margin: 0;
+    padding: 12px;
+    text-align: center;
+    background-color: var(--heading-overlay);
+    color: var(--white-color);
+}
+
+.home-cta {
+    text-align: center;
+    padding: 8px 0;
+}
+
+.cta-button {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 10px 16px;
+    background-color: var(--accent1-color);
+    color: var(--white-color);
+    text-decoration: none;
+}
+
+.newsletter-section h2,
+.trips-table-section h2,
+.trip-card h2 {
+    color: var(--accent1-color);
+    background: none;
+    text-align: left;
+}
+
+.newsletter-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 12px;
+    align-items: end;
+}
+
+.newsletter-form button {
+    padding: 8px 12px;
+    border: 1px solid var(--secondary-color);
+    background-color: var(--accent1-color);
+    color: var(--white-color);
+    cursor: pointer;
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.home-grid article {
+    background-color: var(--primary-color);
+    padding: 12px;
+}
+
+.home-grid img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.home-grid h3 {
+    margin: 12px 0 6px;
+    font-family: var(--heading-font);
+    color: var(--accent1-color);
+}
+
+.trips-intro {
+    text-align: center;
+}
+
+.trips-intro h1 {
+    color: var(--accent1-color);
+    margin-bottom: 8px;
+}
+
+.trip-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+}
+
+.trip-card {
+    border: 1px solid var(--primary-color);
+    padding: 12px;
+}
+
+.trip-card img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    margin-bottom: 8px;
+}
+
+.trips-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.trips-table th,
+.trips-table td {
+    border: 1px solid var(--secondary-color);
+    padding: 8px;
+    text-align: left;
+}
+
+.trips-table th {
+    background-color: var(--primary-color);
+}
+
 footer {
     display: flex;
     justify-content: space-between;
